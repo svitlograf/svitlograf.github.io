@@ -8,7 +8,8 @@
 <meta property="og:title" content="Світлограф — графік відключень світла">
 <meta property="og:description" content="Коли вимкнуть світло — знаєш заздалегідь. Віджети, нагадування, кілька адрес. Безкоштовно в Google Play.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://svitlograf.github.io/">
+<meta property="og:url" content="https://svitlograf.app/">
+<link rel="canonical" href="https://svitlograf.app/">
 <meta name="theme-color" content="#0b0f17">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2232'/%3E%3Cpath d='M36 8 14 36h14l-4 20 24-30H34z' fill='%23facc15'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,8 +54,8 @@ h2{font-size:clamp(34px,4.6vw,56px);line-height:1.05;font-weight:800;letter-spac
 .duo .phone:last-child{right:0;top:0;transform:rotate(4deg)}
 .badge{display:inline-flex;align-items:center;gap:10px;background:#1e2638;border:1px solid #344058;border-radius:999px;padding:10px 18px;font-weight:600;font-size:16px;margin-top:24px}
 .regions{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.regions span{background:var(--card);border:1px solid var(--line);color:var(--text2);border-radius:999px;padding:7px 13px;font-size:14px}
-.regions span.hl{color:var(--text);border-color:#3b4a66}
+.regions a{text-decoration:none;background:var(--card);border:1px solid var(--line);color:var(--text2);border-radius:999px;padding:7px 13px;font-size:14px}
+.regions a.hl{color:var(--text);border-color:#3b4a66}
 .mini{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px 24px;box-shadow:0 30px 60px rgba(0,0,0,.45);width:min(460px,90vw);justify-self:center}
 .mini .row{display:flex;justify-content:space-between;align-items:baseline}
 .mini .st{font-size:34px;font-weight:800}
@@ -129,7 +130,7 @@ nav.dots a.on{background:var(--y);height:26px;border-radius:6px}
       <ul class="list">
         <li><span class="dot" style="background:var(--on)"></span>Стан зараз і скільки ще чекати</li>
         <li><span class="dot" style="background:var(--off)"></span>Наступне відключення для кожної адреси</li>
-        <li><span class="dot" style="background:var(--y)"></span>Київ і Дніпро — черга за адресою автоматично</li>
+        <li><span class="dot" style="background:var(--y)"></span>Київ, Дніпро й шість областей — черга за адресою автоматично</li>
       </ul>
     </div>
     <div class="phone reveal d2"><img src="img/main.webp" alt="Головний екран Світлографа з адресами Дім, Робота, Батьки" loading="lazy"></div>
@@ -200,8 +201,9 @@ nav.dots a.on{background:var(--y);height:26px;border-radius:6px}
       <h2>Київ і області — по всій Україні</h2>
       <p class="lead">Графіки ДТЕК, YASNO та обленерго. Для областей — кнопка «Дізнатися чергу» з офіційним сайтом постачальника.</p>
       <div class="regions">
-        <span class="hl">Київ</span><span class="hl">Київська</span><span>Одеська</span><span>Дніпропетровська</span><span>Львівська</span><span>Харківська</span><span>Вінницька</span><span>Полтавська</span><span>Житомирська</span><span>Миколаївська</span><span>Черкаська</span><span>Чернігівська</span><span>Сумська</span><span>Запорізька</span><span>Хмельницька</span><span>Рівненська</span><span>Волинська</span><span>Тернопільська</span><span>Закарпатська</span><span>Івано-Франківська</span><span>Кіровоградська</span><span>Чернівецька</span>
+        <a href="/kyiv/" class="hl">Київ</a><a href="/dnipro/">Дніпро</a><a href="/kyivska/" class="hl">Київська</a><a href="/dnipropetrovska/">Дніпропетровська</a><a href="/odeska/">Одеська</a><a href="/lvivska/">Львівська</a><a href="/ternopilska/">Тернопільська</a><a href="/mykolaivska/">Миколаївська</a><a href="/vinnytska/">Вінницька</a><a href="/volynska/">Волинська</a><a href="/donetska/">Донецька</a><a href="/zhytomyrska/">Житомирська</a><a href="/zakarpatska/">Закарпатська</a><a href="/zaporizka/">Запорізька</a><a href="/ivano-frankivska/">Івано-Франківська</a><a href="/kirovohradska/">Кіровоградська</a><a href="/poltavska/">Полтавська</a><a href="/rivnenska/">Рівненська</a><a href="/sumska/">Сумська</a><a href="/kharkivska/">Харківська</a><a href="/khmelnytska/">Хмельницька</a><a href="/cherkaska/">Черкаська</a><a href="/chernivetska/">Чернівецька</a><a href="/chernihivska/">Чернігівська</a>
       </div>
+      <p class="note"><a href="/yak-diznatysia-chergu/">Як дізнатися свою чергу</a></p>
     </div>
     <div class="mini reveal d2" aria-label="Приклад віджета">
       <div class="row"><b style="font-size:18px">🏠 Дім</b><span style="color:var(--text2);font-weight:500">Далі: <span class="red">18:00–20:00</span></span></div>
